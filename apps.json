@@ -2425,5 +2425,21 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/arabybot.json"
+  },
+  {
+    "name": "grades_reviews",
+    "title": "Grades.com Reviews",
+    "description": "Ask every customer for a Google review through Grades.com after a Sales Invoice or Delivery Note is submitted",
+    "repo": "https://github.com/smart-sites/grades-erpnext",
+    "logo_url": "https://raw.githubusercontent.com/smart-sites/grades-erpnext/main/grades_reviews/public/images/logo.png",
+    "website": "https://www.grades.com",
+    "documentation": "https://github.com/smart-sites/grades-erpnext#readme",
+    "categories": [
+      "Integrations",
+      "Marketing"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/grades_reviews.json"
   }
 ]

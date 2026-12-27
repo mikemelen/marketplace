@@ -1,0 +1,13 @@
+{
+  "name": "grades_reviews",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "branch": "main",
+      "commit": "6899537ef0cbcd771e5bcb088d7c58a21845a855",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    }
+  ]
+}
